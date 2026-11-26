@@ -31,7 +31,7 @@ const certificatesData = [
         image: 'images/certificates/cert2.jpg',
         title: 'Web Development Fundamentals',
         organization: 'Online Learning Platform',
-        date: '2023',
+        date: '1500',
         link: 'certificates/cert2.pdf'
     },
     {
